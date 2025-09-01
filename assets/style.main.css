@@ -956,13 +956,13 @@ body{ font-family: "Bricolage Grotesque", sans-serif ;}
   z-index: 2
 }
 [class*=bg-] .header-nav .nav > li > a {
-  color: #fff
+  color: #000;
 }
 [class*=bg-] .header-nav .nav > li.active > a, [class*=bg-] .header-nav .nav > li.current-menu-item > a {
   color: #fff
 }
 [class*=bg-] .header-nav .nav > li:hover > a, [class*=bg-] .header-nav .nav > li > a:hover {
-  color: #fff
+  color: #000
 }
 [class*=bg-] .navbar-toggler {
   border-color: #fff;
@@ -971,7 +971,7 @@ body{ font-family: "Bricolage Grotesque", sans-serif ;}
   top: 18px;
 }
 [class*=bg-] .navbar-toggler span {
-  background-color: #fff
+  background-color: #000
 }
 @media only screen and (max-width:991px) {
   [class*=bg-] .header-nav .nav > li > a {

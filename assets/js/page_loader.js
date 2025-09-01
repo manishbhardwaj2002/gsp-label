@@ -1,0 +1,1 @@
+jQuery(document).ready(function(d){setTimeout(function(){d("body").addClass("loaded")},50)});
